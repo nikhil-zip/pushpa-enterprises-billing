@@ -1,0 +1,16 @@
+{
+  "id": "/",
+  "name": "Pushpa Enterprises Billing",
+  "short_name": "Pushpa Billing",
+  "description": "Invoice management for Pushpa Enterprises",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f5",
+  "theme_color": "#174b3d",
+  "icons": [
+    { "src": "/pushpa-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" }
+  ]
+}
