@@ -4,7 +4,7 @@ import { Plus, Trash2, FileText, RotateCcw, Download, Printer, Search, LogOut, C
 import { amountInWords, lineAmount, money } from "./invoice-calculations.js";
 import { makeInvoicePdf } from "./invoice-pdf.js";
 
-const COMPANY = { name: "PUSHPA ENTERPRISES", address: "Mohanapur, Padari Bazar, Gorakhpur, Uttar Pradesh - 273014", phone: "7985971200", gstin: "09QEOPS0689F1ZG" };
+const COMPANY = { name: "PUSHPA ENTERPRISES", address: "Mohanapur, Padari Bazar, Gorakhpur, Uttar Pradesh - 273014", phone: "7985971200", gstin: "dummyyyy" };
 const supabase = import.meta.env.VITE_SUPABASE_URL && import.meta.env.VITE_SUPABASE_ANON_KEY ? createClient(import.meta.env.VITE_SUPABASE_URL, import.meta.env.VITE_SUPABASE_ANON_KEY) : null;
 const today = () => new Date().toLocaleDateString("en-CA");
 const blankItem = () => ({ description: "", size: "", qty: "1", unit: "Pcs", rate: "" });
